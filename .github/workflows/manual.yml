@@ -1,0 +1,10 @@
+name: manual
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  manual:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo disparo manual
